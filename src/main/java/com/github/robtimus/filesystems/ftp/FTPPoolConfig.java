@@ -134,7 +134,7 @@ public final class FTPPoolConfig {
      */
     public static final class Builder {
 
-        private PoolConfig.Builder configBuilder;
+        private final PoolConfig.Builder configBuilder;
 
         private Builder() {
             configBuilder = PoolConfig.custom();
